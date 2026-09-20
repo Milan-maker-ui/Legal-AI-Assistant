@@ -1,7 +1,6 @@
 from app.ingestion.embeddings import (create_query_embedding)
 
 class Retriever:
-
     def __init__(self, vector_store, chunks):
         self.vector_store = vector_store
         self.chunks = chunks
@@ -23,5 +22,4 @@ class Retriever:
                         "distance": float(distance)
                     }
                 )
-
         return results
